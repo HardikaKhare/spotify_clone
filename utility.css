@@ -1,0 +1,32 @@
+.border{
+    border:2px solid rebeccapurple; 
+    margin: 2px;
+}
+.flex{
+    display: flex;
+}
+.items-centre{
+    align-items: center;
+}
+.jusity-centre{
+    justify-content: center;
+}
+.invert{
+    filter: invert(1);
+}
+.bg-black{
+    background-color: black;
+    color: white;
+}
+.bg-grey{
+    background-color: #1f1f1f;
+}
+.p-1{
+    padding: 10px;
+}
+.m-1{
+    margin: 3px;
+}
+.rounded{
+    border-radius: 5px;
+}
