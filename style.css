@@ -58,6 +58,7 @@
     position: absolute;
     bottom: 0;
 
+    padding: 10px 0;
 }
 
 .footer a {
@@ -80,4 +81,41 @@
 }
 .nav img{
     height: 25px;
+}
+.spotify_playlist{
+    padding-left:40px;
+    padding-top:25px;
+}
+.card_container{
+    padding-top: 15px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 165px;
+    
+    position: relative;
+}
+.card img{
+    padding: 8px;
+    width: 90%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+.card >*{
+    padding: 2px 8px;
+}
+.card:hover{
+    background-color: rgb(42, 40, 40);
+}
+.play{
+    position:absolute;
+    bottom: 40px;
+    right: 10px;
+    opacity: 0;
+    transition: all 1s ease-out;
+}
+.play svg{
+    width: 45px;
 }
